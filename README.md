@@ -1,12 +1,13 @@
-<h1 align="center">Hi, I'm Yohannis Tadesse 👋</h1>
-<p align="center"><strong>Full-Stack Developer · Mobile Developer · Software Engineering Student</strong></p>
-<p align="center">Building practical software from Addis Ababa, Ethiopia 🇪🇹</p>
 <p align="center">
-  <a href="https://portfolio-green-two-65.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <img src="./banner.svg" width="100%" alt="Yohannis Tadesse — full-stack and mobile developer, software engineering student at AAU" />
+</p>
+
+<p align="center">
+  <a href="https://portfolio-green-two-65.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/yohannis-tadesse-3405b41ab/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
-## About me
+## A little about me
 
 I'm a Software Engineering student at **Addis Ababa University (AAU)**, graduating in 2028. I enjoy turning ideas into reliable, maintainable web and mobile applications and learning by building real projects.
 
@@ -14,7 +15,7 @@ I'm a Software Engineering student at **Addis Ababa University (AAU)**, graduati
 - 🛠️ Interested in full-stack development, REST APIs, mobile architecture, and responsible AI-assisted development.
 - 🎓 Open to software engineering collaboration.
 
-## Technologies I work with
+## Tech stack
 
 **Languages**
 
@@ -28,23 +29,29 @@ I'm a Software Engineering student at **Addis Ababa University (AAU)**, graduati
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
 
-## Selected projects
+## What I’ve built
 
-| Project | What I worked on | Stack |
-|---|---|---|
-| **Rent Your Bag** | Web and mobile application features, debugging, and user experience improvements | Web & mobile |
-| **HabeshaIQ** | Full-stack admin and client interfaces, authentication, and integration with approximately 86 API endpoints | Next.js, TypeScript, Hono |
-| **[FarmKeeper](https://github.com/DagmawiTewodros/farmkeeper)** | Agricultural management application; mobile navigation and reusable components | Flutter, Dart |
-| **Learning & Rewards Admin Portal** | Quiz management, learning content, and administrative dashboards | React, TypeScript, Vite |
-| **[Mini Git](https://github.com/yohannis-tzr/mini-git)** | Personal programming project | C++ |
-| **[To-Do React](https://github.com/yohannis-tzr/To-Do-react)** | Personal frontend project | React, JavaScript |
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>Rent Your Bag</strong><br>Web and mobile application features, debugging, and user experience improvements.<br><br><sub>WEB · MOBILE</sub></td>
+    <td width="50%" valign="top"><strong>HabeshaIQ</strong><br>Full-stack admin and client interfaces, authentication, and integration with approximately 86 API endpoints.<br><br><sub>NEXT.JS · TYPESCRIPT · HONO</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/DagmawiTewodros/farmkeeper">FarmKeeper ↗</a></strong><br>Agricultural management application; mobile navigation and reusable components.<br><br><sub>FLUTTER · DART</sub></td>
+    <td width="50%" valign="top"><strong>Learning &amp; Rewards Admin Portal</strong><br>Quiz management, learning content, and administrative dashboards.<br><br><sub>REACT · TYPESCRIPT · VITE</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/yohannis-tzr/mini-git">Mini Git ↗</a></strong><br>Personal programming project.<br><br><sub>C++</sub></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/yohannis-tzr/To-Do-react">To-Do React ↗</a></strong><br>Personal frontend project.<br><br><sub>REACT · JAVASCRIPT</sub></td>
+  </tr>
+</table>
 
 ## GitHub activity
 
-My GitHub contribution graph and activity overview below reflect my ongoing work, learning, and collaborations.
+My ongoing work, learning and collaborations are reflected in the contribution graph below.
 
 [Explore my repositories](https://github.com/yohannis-tzr?tab=repositories) · [View my contribution activity](https://github.com/yohannis-tzr#js-contribution-activity)
 
 ---
 
-<p align="center">Always learning. Always building.</p>
+<p align="center"><strong>Always learning. Always building.</strong></p>
