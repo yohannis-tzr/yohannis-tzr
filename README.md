@@ -12,9 +12,7 @@ I'm a Software Engineering student at **Addis Ababa University (AAU)**, graduati
 
 - 💼 Currently contributing to web and mobile development at **Rent Your Bag (RYB)**.
 - 🛠️ Interested in full-stack development, REST APIs, mobile architecture, and responsible AI-assisted development.
-- 🤝 Co-founded a student cybersecurity club at CTBE (AAiT).
-- 🎓 Open to software engineering internship opportunities and collaboration.
-- 📜 Completed Python for Everybody (Coursera, 2023).
+- 🎓 Open to software engineering collaboration.
 
 ## Technologies I work with
 
